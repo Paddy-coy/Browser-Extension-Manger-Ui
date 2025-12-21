@@ -38,7 +38,7 @@ const MainContent = ({colorMode}) => {
       {extensions.map((extension) => (
         <li
           key={extension.id}
-          className={colorMode ? "bg-black w-80 h-96 rounded-xl shadow-md text-white font-mono p-8" : "bg-white w-80 h-96 rounded-xl shadow-md text-black font-mono p-8"}>
+          className={colorMode ? "bg-black w-80 h-90 rounded-xl shadow-md text-white font-mono p-8" : "bg-white w-80 h-90 rounded-xl shadow-md text-black font-mono p-8"}>
           <img
             src={extension.logo}
             alt={extension.name}
